@@ -1,16 +1,67 @@
 {
- "updated": "2026-11-23T14:31:00+09:00",
+ "updated": "2026-11-30T14:57:38+09:00",
  "source": "LMO 駐留軍等労働者労務管理機構 / 横田支部",
  "source_url": "https://www.lmo.go.jp/recruitment/",
  "counts": {
   "active": 63,
-  "archived": 90,
-  "total": 153,
+  "archived": 91,
+  "total": 154,
   "english_posting": 19,
   "bilingual_posting": 12,
   "open_to_public": 61
  },
  "items": [
+  {
+   "id": "031H26112501",
+   "title": "販売事務職",
+   "position": "一般従業員",
+   "description": "【AAFES】販売事務職（1表2等級）\n【職種番号】#0600\n★空席広報番号欄に「整理番号」を記入すること。\n販売店において商品を陳列し、販売する。品物をカウンターに揃える。客をカウンターで待ち応接する。客の選択に応じて品物を見せる。品物について質問に答え、客の選択を手伝う。支払を受け、釣銭を渡し、現金登録機に販売を記録する。品物を包装し、客に渡す。在庫品室から品物を補充する。商品コントロールシートに、所定在庫量、期間中の売上、在庫の現在量及び注文量を記入する。\n割り当てられた他の関連的又は附随的職務を行う。\n★履歴書1枚目12番犯罪歴欄、ない場合は【無し／NONE】と記入。\nまた4枚目17番求職者の署名を忘れず記入。\n職種の変更の範囲：諸機関労務協約附表Ⅰ職務定義書の範囲内\n就業場所の変更の範囲：他の在日米軍施設\n※当該雇用は更新され若しくは更新されない場合があり、更新される場合においても最初の採用から通算した雇用期間は3年間を超えることはない、更新については、次のいずれかまたは複数の基準により判断されます。①当該雇用期間満了時の業務量②従事している業務の進捗状況③米軍の運営状況④当該従業員の勤務成績、態度⑤当該従業員の能力",
+   "location": "横田飛行場（東京都福生市）",
+   "employment": "時給制臨時従業員（雇用期間は１年以内、更新される場合有）",
+   "age": "",
+   "requirements": "【必要な経験等】\n・基本的な英会話能力（英検準2級相当）\n・カスタマーサービスやコンビニエンスストアでの勤務経験があれば尚可",
+   "hours": "週20時間 シフト制 (平日)1630～0130、(日曜)1330～2230の時間内におけるシフト制勤務\n※勤務スケジュールは変更される場合があります",
+   "wage_type": "時間給制",
+   "salary_raw": "時給1,360円",
+   "holidays": "不定期（シフトによる）",
+   "childcare_leave": "無",
+   "insurance": "健康、厚生、労災、雇用",
+   "housing": "無",
+   "car_commute": "可",
+   "commute_allowance": "手当支給（月額最高150,000円）",
+   "openings": "1人",
+   "deadline_net": "書類選考が始まり次第、終了",
+   "office": "駐留軍等労働者労務管理機構横田支部 管理課管理第二係",
+   "remarks": "１ 提出書類 ※軍共通様式\n①履歴書（日英両文）②必要な証明書のコピー③在日米軍従業員の募集に関するアンケート④日本国籍の方以外の方（永住者に限る）は、有効な在留カードの両面コピー又は特別永住者証明書、パスポート、永住許可の査証（VISA）の両面コピー\n２ 提出方法\n上記の書類を以下の【提出先】窓口へ業務時間内に直接持参するか、郵送でご提出ください。\n事情により郵便受けに直接投函される場合は支部まで必ずご連絡ください。\n【申込期限】\n軍が求人終了の判断を下し次第、即終了\n書類が揃わないものは受付できません。\n【提出先】〒196-0005\n東京都昭島市代官山二丁目4番4号 昭島昭和第2ビル4階\n駐留軍等労働者労務管理機構 横田支部 管理課管理第二係\n問合せ先：TEL 042-542-7663（09:00-18:00、土日祝日は除く）\n３ 申込みに関する注意事項\n・書類に不備・不足等があった場合、ご連絡します。・書類の補正を全て完了する必要があります。\n４ 選考結果等\n・選考結果については、米軍の担当者からメール又は電話で連絡があります。\n・選考結果の連絡は、書類選考通過者のみに行います。番号非通知の着信を拒否している場合は連絡できません。・応募書類は返却できません。・障害がある方もご応募ください。採用は障害の有無にかかわらず適性と能力により判断されます。",
+   "posted": "2026/11/25",
+   "category": "office",
+   "contract": "HOURLY",
+   "employment_type": "hourly",
+   "salary_base": null,
+   "salary_allowance": null,
+   "salary_total": null,
+   "salary_hourly": 1360,
+   "eng_level": null,
+   "eng_toeic": null,
+   "eng_raw": "",
+   "jp_mentioned": false,
+   "jp_note": "",
+   "age_min": null,
+   "age_max": null,
+   "grade": "1-2",
+   "org_ja": "",
+   "org_en": "",
+   "lpl": null,
+   "internal_only": false,
+   "posting_lang": "",
+   "desc_en_official": "",
+   "sources": [
+    "LMO"
+   ],
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "active": true
+  },
   {
    "id": "031M26111905",
    "title": "道路及び土地用具修理工",
@@ -61,7 +112,7 @@
     "FSS"
    ],
    "first_seen": "2026-11-23",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-30",
    "active": true
   },
   {
@@ -114,7 +165,7 @@
     "FSS"
    ],
    "first_seen": "2026-11-23",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-30",
    "active": true
   },
   {
@@ -167,7 +218,7 @@
     "FSS"
    ],
    "first_seen": "2026-11-23",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-30",
    "active": true,
    "title_en": "Waiter / Waitress"
   },
@@ -221,7 +272,7 @@
     "FSS"
    ],
    "first_seen": "2026-11-23",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-30",
    "active": true
   },
   {
@@ -272,7 +323,7 @@
     "LMO"
    ],
    "first_seen": "2026-11-23",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-30",
    "active": true,
    "title_en": "Waiter / Waitress"
   },
@@ -434,7 +485,7 @@
     "FSS"
    ],
    "first_seen": "2026-11-09",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-30",
    "active": true,
    "title_en": "Vehicle dispatch job",
    "description_en": "[Job type] Vehicle dispatch position (1 table 4 grades)\n[Job number] #0236\n★Enter the \"reference number\" in the vacancy publicity number column.\nReceive and record transportation requests in writing or by verbal or telephone communication. Selects and dispatches a vehicle suitable for the purpose of the request.\n★Civil history column 12 on the first page of your resume, if you don't have it, write [NONE]\nAlso, don't forget to write your signature in the job applicant signature field on number 17 on the 4th sheet.\nScope of change in job type: Within the scope of the basic labor contract Appendix I job definition\nScope of work location change: Other U.S. military facilities in Japan"
@@ -483,13 +534,13 @@
    "lpl": 4,
    "internal_only": false,
    "posting_lang": "en",
-   "desc_en_official": "Minimum Qualification \n1. Position Title: \n    Facility Planning Specialist #0265 \n    374CES/CENM \n2. Basic Wage Table, Grade, and LPL:  \n     BWT 1-07, LPL-4 \n \n3. Language Proficiency Level (LPL): 4  \nLPL TOEIC ALCPT(LD) ALCPT TOEFL  CASEC EIKEN ~8 Feb 16 8 Feb 16~ PBT CBT  iBT \n4 860-990 86-100 N/A 600~ 250~ 100~ N/A 1st \n \n4. Knowledge, Skills, and Experience: \n• Work experience in coordinating and working with various agencies (both US and \nGOJ) and local municipality community officers.  \n• Skills to prepare statements, documents and visual aid related to all base activities \nto include operations and/or construction. \n• Ability to advise leadership on all matters pertaining to host nation issues and the \npolitical landscape both throughout Japan and in the local area. \n \n5. License Requirement: \n• Current possession of Ordinary Vehicle Driver’s License. \n \n6. Others:  \n• Working at construction site, exposed to loud noise, dust, extreme weather, and \nirregular schedule work. \n• Working at business lunches or dinners.           \n          \nWork Schedule: \n• Work Hours:        40 hours/ week  \n• Workdays:            Mon-Fri \n• Day Off:               Sat, Sun  \n• Work Schedule:   0730-1615 \n• Recess:               1130-1215  \nRemarks:  \n• The start date for this position is 1 Jan 27 or later. \n• The duty location / section / work schedule/ employment period may be changed at \nmanagement’s request. For any questions or concerns, please contact the JN \nStaffing Section. \n \nMain Duties \n \nResponsible for program/project management of all aspects of assigned activities and civil \nengineering projects from conception to construction completion/financial closeout to \ninclude Government of Japan (GOJ) funded as well as US funded design/construction \nprojects. \nPerforms professional duties as the Civil Engineering Squadron (CES) recognized expert \ncovering the full range of civil \nengineering expertise.  \nPerforms construction management. Visits construction sites during execution of assigned \nprojects to verify USAF directives and decisions are carried out. Documents and reports to \ncontracting officers are any observed violation of contract requirements. Coordinates with \ninternal and outside agencies as necessary to ensure appropriate corrective actions are \ntaken for noted deficiencies \nResponsible for engineering support of in-house programs. Acts as senior civil engineer \nmaking technical decisions as required",
+   "desc_en_official": "Minimum Qualification \n1. Position Title: \n    Facility Planning Specialist #0265 \n    374CES/CENM \n2. Basic Wage Table, Grade, and LPL:  \n     BWT 1-07, LPL-4 \n \n3. Language Proficiency Level (LPL): 4  \nLPL TOEIC ALCPT(LD) ALCPT TOEFL  CASEC EIKEN ~8 Feb 16 8 Feb 16~ PBT CBT  iBT \n4 860-990 86-100 N/A 600~ 250~ 100~ N/A 1st \n \n4. Knowledge, Skills, and Experience: \n• Work experience in coordinating and working with various agencies (both US and \nGOJ) and local municipality community officers.  \n• Skills to prepare statements, documents and visual aid related to all base activities \nto include operations and/or construction. \n• Ability to advise leadership on all matters pertaining to host nation issues and the \npolitical landscape both throughout Japan and in the local area. \n \n5. License Requirement: \n• Current possession of Ordinary Vehicle Driver’s License. \n \n6. Others:  \n• Working at construction site, exposed to loud noise, dust, extreme weather, and \nirregular schedule work. \n• Working at business lunches or dinners.           \n          \nWork Schedule: \n• Work Hours:        40 hours/ week  \n• Workdays:            Mon-Fri \n• Day Off:               Sat, Sun \n• Work Schedule:   0730-1615 \n• Recess:               1130-1215  \nRemarks:  \n• The start date for this position is 1 Jan 27 or later. \n• The duty location / section / work schedule/ employment period may be changed at \nmanagement’s request. For any questions or concerns, please contact the JN \nStaffing Section. \n \nMain Duties \n \nResponsible for program/project management of all aspects of assigned activities and civil \nengineering projects from conception to construction completion/financial closeout to \ninclude Government of Japan (GOJ) funded as well as US funded design/construction \nprojects. \nPerforms professional duties as the Civil Engineering Squadron (CES) recognized expert \ncovering the full range of civil \nengineering expertise.  \nPerforms construction management. Visits construction sites during execution of assigned \nprojects to verify USAF directives and decisions are carried out. Documents and reports to \ncontracting officers are any observed violation of contract requirements. Coordinates with \ninternal and outside agencies as necessary to ensure appropriate corrective actions are \ntaken for noted deficiencies \nResponsible for engineering support of in-house programs. Acts as senior civil engineer \nmaking technical decisions as required",
    "sources": [
     "LMO",
     "FSS"
    ],
    "first_seen": "2026-11-09",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-30",
    "active": true,
    "title_en": "Facility planning specialist",
    "description_en": "[Job type] Facility planning specialist (1 table 7 grade)\n[Job number] #0265\n★Enter the \"reference number\" in the vacancy publicity number column.\nManage the planning, design, accounting, and construction management of construction plans for on-base facilities until the completion of construction.\n★Civil history column 12 on the first page of your resume, if you don't have it, write [NONE]\nAlso, don't forget to write your signature in the job applicant signature field on number 17 on the 4th sheet.\nScope of change in job type: Within the scope of the basic labor contract Appendix I job definition\nScope of work location change: Other U.S. military facilities in Japan"
@@ -542,7 +593,7 @@
     "LMO"
    ],
    "first_seen": "2026-11-09",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-30",
    "active": true,
    "title_en": "equipment maintenance mechanic",
    "description_en": "[AAFES] Equipment Maintenance Mechanic (2 Table 7 Grade)\n[Job number] #2055\n★Enter the \"reference number\" in the vacancy publicity number column.\nWe carry out work related to overhauling, repair, parts replacement, adjustment, reassembly, and final functional inspection of a wide variety of equipment, such as cold rooms or refrigerators, air conditioning equipment, confectionery baking boards, ranges, mixers, steam tables, soda water makers, sinks, office equipment, cash registers, etc. Inspect equipment or its parts visually and audibly or by functional tests and diagnose malfunctions. Remove the failed part or disassemble the failed tissue. Repair or replace parts. Make small parts using lathes, milling machines, or hand tools as necessary. Rewind the electric motor when necessary. Installs power distribution equipment such as connecting and fixing switches, light sockets, conduits, etc.\nPerforms other related or incidental duties as assigned.\n★In the criminal history column No. 12 on the first page of your resume, write [NONE] if you do not have any.\nAlso, don't forget to write the signature of job seeker number 17 on the 4th sheet.\nScope of change in job type: Within the scope of Annex I Job Definition of Labor Agreements between Agencies\nScope of work location change: Other U.S. military facilities in Japan"
@@ -755,7 +806,7 @@
     "LMO"
    ],
    "first_seen": "2026-10-19",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-30",
    "active": true,
    "title_en": "administrator",
    "description_en": "[Job type] Administrator (1 table 6 grade)\n[Job number] #0484\n★Enter the \"reference number\" in the vacancy publicity number column.\nIn the department to which the Chief Counselor of the U.S. Forces Japan Headquarters belongs, he performs all administrative work related to the Chief Counselor's command, supervision, decision-making, etc. of his units in both English and Japanese.\n★Civil history column 12 on the first page of your resume, if you don't have it, write [NONE]\nAlso, don't forget to write your signature in the job applicant signature field on number 17 on the 4th sheet.\nScope of change in job type: Within the scope of the basic labor contract Appendix I job definition\nScope of work location change: Other U.S. military facilities in Japan\n[Language proficiency level: 4] When applying for this position, you must attach a copy of one of the following language qualification certificates.\nTOEIC 860 points or higher, ALCPT 86 points (tests taken before February 8, 2016), TOEFL (PBT) 600 points, TOEFL (CBT) 250 points, TOEFL (iBT) 100 points, Eiken Grade 1 or higher\nLanguage certifications other than those listed above will not be accepted. (Certificate copy required)"
@@ -810,7 +861,7 @@
     "FSS"
    ],
    "first_seen": "2026-10-19",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-30",
    "active": true,
    "title_en": "Accounting Technician"
   },
@@ -864,7 +915,7 @@
     "FSS"
    ],
    "first_seen": "2026-10-19",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-30",
    "active": true,
    "title_en": "Accounting Technician"
   },
@@ -971,7 +1022,7 @@
     "LMO"
    ],
    "first_seen": "2026-10-19",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-30",
    "active": true,
    "title_en": "Auto Body & Fender Repairer"
   },
@@ -1133,7 +1184,7 @@
     "FSS"
    ],
    "first_seen": "2026-10-19",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-30",
    "active": true,
    "title_en": "librarian position",
    "description_en": "[Job type] Librarian position (1 table 6 grade)\n[Job number] #0112\n★Enter the \"reference number\" in the vacancy publicity number column.\nPerform work in a multi-processing/multi-programming environment, including installing and operating computer equipment and related auxiliary and peripheral equipment according to procedures.\n★Civil history column 12 on the first page of your resume, if you don't have it, write [NONE]\nAlso, don't forget to write your signature in the job applicant signature field on number 17 on the 4th sheet.\nScope of change in job type: Within the scope of the basic labor contract Appendix I job definition\nScope of work location change: Other U.S. military facilities in Japan\n[Language proficiency level: 3] When applying for this position, you must attach a copy of a certificate of one of the following language qualifications.\nTOEIC 730 points and above, ALCPT 90 points and above (76 points before 2016), TOEFL (PBT) 550 points and above, TOEFL (CBT) 210 points and above, TOEFL (iBT) 80 points and above, CASEC 870 points and above, EIKEN Pre-1 grade and above.\nLanguage certifications other than those listed above will not be accepted. (Certificate copy required)"
@@ -1186,7 +1237,7 @@
     "LMO"
    ],
    "first_seen": "2026-10-19",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-30",
    "active": true,
    "title_en": "Service Worker"
   },
@@ -1403,7 +1454,7 @@
     "FSS"
    ],
    "first_seen": "2026-10-19",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-30",
    "active": true,
    "title_en": "golf course maintenance worker",
    "description_en": "[Job type] Golf course maintenance worker (2nd table 4th grade)\n[Job number] #2149\n★Enter the \"reference number\" in the vacancy publicity number column.\nCourse maintenance, lawn maintenance, and operation and management of related equipment to maintain course condition at the Tama Golf Course for the U.S. Forces in Japan.\n・Daily course setup and maintenance, including cup cutting, setting up tee markers, refilling water coolers, leveling sand in bunkers, and cleaning the course.\n- Lawn management such as aeration, weed removal, and sanding, and assistance with course renovation projects.\n・Driving and operating lawn mowers, small tractors, etc., and daily maintenance such as cleaning, greasing, and refueling equipment.\n★In the criminal history column No. 12 on the first page of your resume, write [NONE] if you do not have any.\nAlso, don't forget to write the signature of job seeker number 17 on the 4th sheet.\nScope of change in job type: Within the scope of Annex I Job Definition of Labor Agreements between Agencies\nScope of work location change: Other U.S. military facilities in Japan\n*Employment may or may not be renewed, and even if renewed, the total employment period from the first hire will not exceed three years. Renewal will be determined based on one or more of the following criteria: ① Work load at the end of the relevant employment period ② Progress of the work being engaged in ③ U.S. military operational status ④ Work performance and attitude of the employee ⑤ Abilities of the employee"
@@ -1559,7 +1610,7 @@
     "LMO"
    ],
    "first_seen": "2026-10-05",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-30",
    "active": true,
    "title_en": "tractor trailer driver",
    "description_en": "[Occupation] Tractor/trailer driver (Table 2, Grade 7)\n[Job number] #2370\n★Enter the \"reference number\" in the vacancy publicity number column.\nDriving buses and large vehicles of 10 tons or less carrying passengers and luggage. Operation of a forklift, including lifting and unloading cargo. Move between facilities within U.S. military facilities and on public roads and highways.\n★Civil history column 12 on the first page of your resume, if you don't have it, write [NONE]\nAlso, don't forget to write your signature in the job applicant signature field on number 17 on the 4th sheet.\nScope of change in job type: Within the scope of the basic labor contract Appendix I job definition\nScope of work location change: Other U.S. military facilities in Japan"
@@ -1614,7 +1665,7 @@
     "FSS"
    ],
    "first_seen": "2026-10-05",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-30",
    "active": true,
    "title_en": "Automotive Mechanic",
    "description_en": "[Occupation] Automotive mechanic (2nd table 7th grade)\n[Job number] #2034\n★Enter the \"reference number\" in the vacancy publicity number column.\nAt U.S. military facilities in Japan, perform general management/investigation centered on maintenance, daily inspection, and repair of vehicles such as aircraft refueling vehicles.\n★Civil history column 12 on the first page of your resume, if you don't have it, write [NONE]\nAlso, don't forget to write your signature in the job applicant signature field on number 17 on the 4th sheet.\nScope of change in job type: Within the scope of the basic labor contract Appendix I job definition\nScope of work location change: Other U.S. military facilities in Japan"
@@ -1669,7 +1720,7 @@
     "FSS"
    ],
    "first_seen": "2026-10-05",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-30",
    "active": true,
    "title_en": "Accounting Technician",
    "description_en": "[Job type] Accounting engineer (JRHA) (1 table, 4 grades)\n[Job number] #0007\n★Enter the \"reference number\" in the vacancy publicity number column.\nExamination and processing of various accounting documents, system input and confirmation work at US military-related institutions in Japan\n・Checking the contents of contracts, etc., creating and reviewing various accounting documents, and system processing\n・Daily financial reporting data and expense processing using a dedicated accounting system, and checking the accuracy of data\n・Regular confirmation of service contracts and interdepartmental agreements, and verification of provided services and contract conditions.\n・Voucher processing, email/document creation, and various inquiry response tasks in both English and Japanese\n★Civil history column 12 on the first page of your resume, if you don't have it, write [NONE]\nAlso, don't forget to write your signature in the job applicant signature field on number 17 on the 4th sheet.\nScope of change in job type: Within the scope of the basic labor contract Appendix I job definition\nScope of work location change: Other U.S. military facilities in Japan"
@@ -1718,13 +1769,13 @@
    "lpl": 2,
    "internal_only": false,
    "posting_lang": "en",
-   "desc_en_official": "Minimum Qualification \n1. Position Title:\nDental Assistant, #5000\nDHA/JLKB000\n2. Basic Wage Table, Grade, and LPL:\nBWT 5-2, LPL: 2\n3. Language Proficiency Level (LPL): 2\n4. Knowledge, Skills, and Abilities:\n• Experience in operating computers with office automation software, such as Microsoft Word, \nExcel, Outlook, etc. to prepare spreadsheets and e-mail.\n5. Others:\n• Must receive vaccination against Flu, Measles, Mumps, Rubella, Varicella, Hepatitis B and \nTetanus after the employment date.\nL\nPL TOEIC ALCPT(LD) ALCPT TOEFL CASEC EIKEN ~8 Feb 16 8 Feb 16~ PBT CBT iBT \n2 550-729 66-75 75-89 460-549 140-209 50-79 560-869 2nd \nWork Schedule: \n• Work Hours: 40 hours/ week\n• Workdays: Monday - Friday\n• Work Schedule: 7:00 - 16:00\nRemarks: \n• The duty location / section / work schedule may be changed at management’s request. For\nany questions or concerns, please contact the JN Staffing Section.\nMain Duties \nPerforms chairside assistance duties during examinations and treatment. Prepares patients for \ntreatment such as reviewing health history. \nPreparing instruments and dental treatment room. Cleans treatment area for the next patient in \naccordance with guidelines. \nSchedules appointments and reviews patient charts. \nPerforms other related or incidental duties as assigned.",
+   "desc_en_official": "Minimum Qualification \n1. Position Title:\nDental Assistant, #5000\nDHA/JLKB000\n2. Basic Wage Table, Grade, and LPL:\nBWT 5-2, LPL: 2\n3. Language Proficiency Level (LPL): 2\n4. Knowledge, Skills, and Abilities:\n• Experience in operating computers with office automation software, such as Microsoft Word, \nExcel, Outlook, etc. to prepare spreadsheets and e-mail.\n5. Others:\n• Must receive vaccination against Flu, Measles, Mumps, Rubella, Varicella, Hepatitis B and \nTetanus after the employment date.\nLPL TOEIC ALCPT(LD) ALCPT TOEFL CASEC EIKEN ~8 Feb 16 8 Feb 16~ PBT CBT iBT \n2 550-729 66-75 75-89 460-549 140-209 50-79 560-869 2nd \nWork Schedule: \n• Work Hours: 40 hours/ week\n• Workdays: Monday - Friday\n• Work Schedule: 7:00 - 16:00\nRemarks: \n• The duty location / section / work schedule may be changed at management’s request. For\nany questions or concerns, please contact the JN Staffing Section.\nMain Duties \nPerforms chairside assistance duties during examinations and treatment. Prepares patients for \ntreatment such as reviewing health history. \nPreparing instruments and dental treatment room. Cleans treatment area for the next patient in \naccordance with guidelines. \nSchedules appointments and reviews patient charts. \nPerforms other related or incidental duties as assigned.",
    "sources": [
     "LMO",
     "FSS"
    ],
    "first_seen": "2026-10-05",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-30",
    "active": true,
    "title_en": "dental assistant profession",
    "description_en": "[Job type] Dental assistant position (5 tables, 2nd grade)\n[Job type number] #5000\n★Enter the \"reference number\" in the vacancy publicity number column.\n- Assist doctors who perform dental checkups and treatment.\n・Measure the patient's blood pressure and pulse.\n・Prepare treatment equipment and examination rooms according to guidelines and keep the hospital clean.\n・Record medical details and file them.\n- Arrange the patient's next appointment.\n・Perform other related duties as assigned.\n★Civil history column 12 on the first page of your resume, if you don't have it, write [NONE]\nAlso, don't forget to write your signature in the job applicant signature field on number 17 on the 4th sheet.\nScope of change in job type: Within the scope of the basic labor contract Appendix I job definition\nScope of work location change: Other U.S. military facilities in Japan"
@@ -1773,13 +1824,13 @@
    "lpl": 0,
    "internal_only": false,
    "posting_lang": "bilingual",
-   "desc_en_official": "Minimum Qualification \n応募要件 \n1. Position Title, Number/職種名、職番:\nMobile Industrial Equipment Operator #2418\n自動産業機械操作員 374 CES/CEOHP 施設中隊\n2. Basic Wage Table, Grade\n基本給表、職番、等級:\nBWT\n 2-05, 2表 5等級\n3. Knowledge, Skills and Work Experience/知識、技能、職務経験:\n• Experienc\ne and/or training in operating vehicles such as trucks, dump trucks and \nforklifts.\nトラック、ダンプカー、およびフォークリフトなどの車両運転（操作）に関する実務\n経験、または訓練(研修）を受けた経験があること。\n• Experience related to landscaping or road work is desirable.\n造園や道路工事に関連した作業の経験があることが望ましい。\n4. Licens\ne and Certificate Requirement/必要資格等 (要証明証コピー)\n• Large Sized Vehicle Driver’s License.\n大型自動車運転免許証\n• Lar\nge Special Sized Vehicle Driver’s License\n大型特殊自動車運転免許証\n• Forklift Operator’s Certificate.\nフォークリフト技能講習修了証\n• Constructional Equipment Vehicle Operator’s Certificate (Land Grading/ Carriage)\n• 車両系建設機器（整地/運搬/積み込み用及び掘削用）運転技能講習修了証\n5. Others / その他：\n• Physical ability to manually carry items weighting around 40 kg.\n約 40 キロの重量物を手で運ぶ身体能力。\n• Able to work outdoor under all weather conditions.\nあらゆる天候下での屋外作業ができる。\nWork schedule： \n• Work Hours:  40 hours / week\n• W\norkdays:  Mon - Fri\n• Day\n Off: Sat, Sun\n     勤務時間：週40時間        \n　　勤務日：月曜日～金曜日\n    休日: 土曜、日曜日 \n• Work Schedule: 0730-1615   勤務時間：07:30 – 16:15 \nRemarks: \n• The duty location / section / work schedule may be changed at management’s request.\nFor any questions or concerns, please contact the JN Staffing Section.\n監督者からのリクエストにより勤務場所・部署・勤務予定表が変わる可能性がありま\nす。ご質問やご不明な点がございましたら人事部雇用課までお問い合わせください。\n \nMain Duties / 主な仕事 \nOperates tractors and tractors and towed or attached equipment or attached equipment on \nlevel or rolling terrain or rolling terrain such as open fields, parks, lawns, and along as open \nfields, parks, lawns, and along roadways. roadways. \nPerforms duties involved in maintenance, maintenance, repair, and construction of rigid \npavements or similar repair, and construction of rigid pavements or similar concrete surfaces. \nsurfaces.  \nトラクター及び付属機具等を操作し、平地や起伏があったりする広い土地、公園、芝生地、\n道路沿い等の土地の作業を行う \n硬質の舗道やコンクリート表面のメンテナンス、修理及び工事を含む作業を行う。 \nCondition of Employment:   \nThis position is designated as Mission Essential. Incumbents are required to report to work or \nto remain at work to accomplish the mission of US Forces Japan during emergencies or \nexigent situations. Designations are NOT tied to combat operations or mobilization. \n \n本職務はミッションエッセンシャルに指定されています。採用者は緊急事態または緊迫した\n状況下において、在日米軍の任務を遂行するために、職場に出勤すること、または職場に留\nまって業務を継続することが義務付けられています。なお、この指定は戦闘作戦や動員に連\n動するものではありません。",
+   "desc_en_official": "Minimum Qualification \n応募要件 \n1. Position Title, Number/職種名、職番:\nMobile Industrial Equipment Operator #2418\n自動産業機械操作員 374 CES/CEOHP 施設中隊\n2. Basic Wage Table, Grade\n基本給表、職番、等級:\nBWT 2-05, 2表 5等級\n3. Knowledge, Skills and Work Experience/知識、技能、職務経験:\n• Experience and/or training in operating vehicles such as trucks, dump trucks and \nforklifts.\nトラック、ダンプカー、およびフォークリフトなどの車両運転（操作）に関する実務\n経験、または訓練(研修）を受けた経験があること。\n• Experience related to landscaping or road work is desirable.\n造園や道路工事に関連した作業の経験があることが望ましい。\n4. License and Certificate Requirement/必要資格等 (要証明証コピー)\n• Large Sized Vehicle Driver’s License.\n大型自動車運転免許証\n• Large Special Sized Vehicle Driver’s License\n大型特殊自動車運転免許証\n• Forklift Operator’s Certificate.\nフォークリフト技能講習修了証\n• Constructional Equipment Vehicle Operator’s Certificate (Land Grading/Carriage)\n• 車両系建設機器（整地/運搬/積み込み用及び掘削用）運転技能講習修了証\n5. Others / その他：\n• Physical ability to manually carry items weighting around 40 kg.\n約 40 キロの重量物を手で運ぶ身体能力。\n• Able to work outdoor under all weather conditions.\nあらゆる天候下での屋外作業ができる。\nWork schedule： \n• Work Hours:  40 hours / week\n• Workdays:  Mon - Fri\n• Day Off: Sat, Sun\n     勤務時間：週40時間        \n　　勤務日：月曜日～金曜日\n    休日: 土曜、日曜日 \n• Work Schedule: 0730-1615   勤務時間：07:30 – 16:15 \nRemarks: \n• The duty location / section / work schedule may be changed at management’s request.\nFor any questions or concerns, please contact the JN Staffing Section.\n監督者からのリクエストにより勤務場所・部署・勤務予定表が変わる可能性がありま\nす。ご質問やご不明な点がございましたら人事部雇用課までお問い合わせください。\n \nMain Duties / 主な仕事 \nOperates tractors and tractors and towed or attached equipment or attached equipment on \nlevel or rolling terrain or rolling terrain such as open fields, parks, lawns, and along as open \nfields, parks, lawns, and along roadways. roadways. \nPerforms duties involved in maintenance, maintenance, repair, and construction of rigid \npavements or similar repair, and construction of rigid pavements or similar concrete surfaces. \nsurfaces.  \nトラクター及び付属機具等を操作し、平地や起伏があったりする広い土地、公園、芝生地、\n道路沿い等の土地の作業を行う \n硬質の舗道やコンクリート表面のメンテナンス、修理及び工事を含む作業を行う。 \nCondition of Employment:   \nThis position is designated as Mission Essential. Incumbents are required to report to work or \nto remain at work to accomplish the mission of US Forces Japan during emergencies or \nexigent situations. Designations are NOT tied to combat operations or mobilization. \n \n本職務はミッションエッセンシャルに指定されています。採用者は緊急事態または緊迫した\n状況下において、在日米軍の任務を遂行するために、職場に出勤すること、または職場に留\nまって業務を継続することが義務付けられています。なお、この指定は戦闘作戦や動員に連\n動するものではありません。",
    "sources": [
     "LMO",
     "FSS"
    ],
    "first_seen": "2026-10-05",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-30",
    "active": true,
    "title_en": "automatic industrial machine operator",
    "description_en": "[Job type] Automatic industrial machine operator (Table 2, Grade 5)\n[Job number] #2418\n★Enter the \"reference number\" in the vacancy publicity number column.\nOperate tractors and attached equipment to work on flat or undulating large areas, parks, lawns, roadsides, etc. Perform work including maintenance, repair and construction of hard pavement and concrete surfaces.\n★Civil history column 12 on the first page of your resume, if you don't have it, write [NONE]\nAlso, don't forget to write your signature in the job applicant signature field on number 17 on the 4th sheet.\nScope of change in job type: Within the scope of the basic labor contract Appendix I job definition\nScope of work location change: Other U.S. military facilities in Japan"
@@ -2258,7 +2309,7 @@
     "LMO"
    ],
    "first_seen": "2026-09-07",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-30",
    "active": true,
    "title_en": "accounting position"
   },
@@ -2417,7 +2468,7 @@
     "FSS"
    ],
    "first_seen": "2026-09-07",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-30",
    "active": true,
    "title_en": "Cook"
   },
@@ -2469,7 +2520,7 @@
     "LMO"
    ],
    "first_seen": "2026-09-07",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-30",
    "active": true,
    "title_en": "maintenance mechanic",
    "description_en": "[Job type] Maintenance mechanic (2nd table 6th grade) [Vacancy PR number] MLA (IV) 26-217-01\n★Write the \"reference number\" in the blank space at the top of your resume.\n*You may be hired from a lower grade (grade 2, table 5) depending on your qualifications and experience.\n*If you have applied for MLA(IV)26-217 once, there is no need to reapply.\nLead or assist in the maintenance, repair, or replacement of air conditioning and ventilation systems. For individual air conditioners, we perform everything from checking the condition using a tester to disassembling and reassembling parts, gas welding, refrigerant recovery, and issuing certificates. Central air conditioners maintain safe operation by managing equipment operations, cleaning cooling towers and underground water tanks, adding chemicals, and replacing various filters and V-belts. Attends daily meetings, escorts and supervises contractors, and assists with plumbing shop operations. In addition to cleaning the shop, organizing tools, and taking inventory on a daily basis, they also pick up trash, mow the lawn, and remove snow within the facility depending on the season, and undergo mandatory training every year.\n★If there is no criminal history column in No. 12 on the first page of your resume, write [NONE].\nAlso, don't forget to write your signature in the job applicant signature field on number 17 on the 4th sheet.\nScope of change in job type: Within the scope of the basic labor contract Appendix I Job Definition\nScope of work location change: Other U.S. military facilities in Japan\n[Wage] 2nd table 6th grade: Basic salary 260,400 yen Regional allowance 52,080 yen / 2nd table 5th grade: Basic salary 251,700 yen Regional allowance 50,340 yen"
@@ -2737,7 +2788,7 @@
     "FSS"
    ],
    "first_seen": "2026-08-25",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-30",
    "active": true,
    "title_en": "electric wire worker"
   },
@@ -2789,7 +2840,7 @@
     "LMO"
    ],
    "first_seen": "2026-08-25",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-30",
    "active": true,
    "title_en": "Engineering profession (adaptive specialist work)"
   },
@@ -3214,7 +3265,7 @@
     "FSS"
    ],
    "first_seen": "2026-08-17",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-30",
    "active": true,
    "title_en": "Security Guard"
   },
@@ -3268,7 +3319,7 @@
     "FSS"
    ],
    "first_seen": "2026-08-17",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-30",
    "active": true,
    "title_en": "Accounting Technician"
   },
@@ -3540,7 +3591,7 @@
     "FSS"
    ],
    "first_seen": "2026-08-11",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-30",
    "active": true,
    "title_en": "Plumber"
   },
@@ -3698,7 +3749,7 @@
     "LMO"
    ],
    "first_seen": "2026-08-11",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-30",
    "active": true,
    "title_en": "Service Worker",
    "description_en": "[Job type] Service worker (bellboy/bellgirl)\n- At the hotel, work such as transporting luggage, guiding customers, responding to questions from customers, etc.\n・Procedure for shipping customer's luggage.\n・Perform other related/incidental duties.\nScope of change in job type: Within the scope of Annex I Job Definition of Labor Agreements of Various Agencies\nScope of work location change: Other U.S. military facilities in Japan"
@@ -3751,7 +3802,7 @@
     "LMO"
    ],
    "first_seen": "2026-08-11",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-30",
    "active": true,
    "title_en": "Accounting Technician"
   },
@@ -3855,7 +3906,7 @@
     "LMO"
    ],
    "first_seen": "2026-08-11",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-30",
    "active": true,
    "title_en": "Freight Rate Specialist"
   },
@@ -4011,13 +4062,13 @@
    "lpl": 0,
    "internal_only": false,
    "posting_lang": "bilingual",
-   "desc_en_official": "Minimum Qualification \n採用基準 \n1. Position Title, Number／職種名、職番:\nElectrician, 電気工 #2094\n374 CES/CEOFA (Fire Alarms)\n2. Basic Wage Table, Grade／\n基本給表、等級\nBWT 2-07 2 表 7 等級\n3. Knowledge, Skill and Experience／知識、技能、職務経験:\n• Knowledge and skills to maintenance of electrical wiring system and related\nelectrical equipment.\n電気配線組織や関連する電気機器の整備・保守を行う知識と技能。\n• Experience in maintenance of fire alarm systems and protection equipment is\ndesirable.\n火災警報システムや防火設備機器の修理経験が望ましい。\n• Understanding of basic level of English Language is desirable.\n基礎レベルの英語を理解出来る事が望ましい。\n4. License Required／ 必要免許:\n• Current possession of a valid Electrician’s License (Denki Koji-shi 2nd Level).\n電気工事士2種免許証\n• Current possession of Ordinary Vehicle Driver’s License. (not automatic\ntransmission limited)\n普通自動車運転免許 （オートマ限定不可）\nWork schedule：\n• Work Hours: 40 hours / week\n• W\norkdays: Mon - Fri\n• W\nork Schedule: 0730-1615\n• R\necess: 11:30-12:15\n労働時間: 週40時間\n勤務日: 月～金曜日\nワークスケジュール: 07:30-16:15\n休憩時間: 11:30-12:15\nRemarks: \n• The duty location/section/work schedule may be changed at management’s request. For\nany questions or concerns, please contact the Civilian Personnel Flight.\n監督者からのリクエストにより、勤務場所・部署・勤務時間が変わる可能性があります。ご質問や\nご不明な点がございましたら人事部雇用課までお問い合わせください。\nMain Duties 主な仕事\nPerforms various duties to maintain the Fire Alarm System and Fire Protection equipment installed \nin the base facilities and housing complexes. \nUses and maintains various types of hand and/or power tools, such as screwdrivers, pliers, wire \ncutters, soldering irons, cable pullers, hydraulic benders, and pipe threading machines. \nPerforms other related or incidental duties as assigned. \n基地内の各種施設、住宅に設置されている火災警報システムや防火設備の整備に伴う様々な作業を行 \nう。 \nドライバー、ペンチ、ワイヤーカッター、はんだごて、管用ねじ切り等の様々な手工具、電動式工具を使う。 \n(意訳) \nその他、割り当てられた関連業務または付随業務を遂行する。",
+   "desc_en_official": "Minimum Qualification \n採用基準 \n1. Position Title, Number／職種名、職番:\nElectrician, 電気工 #2094\n374 CES/CEOFA (Fire Alarms)\n2. Basic Wage Table, Grade／\n基本給表、等級\nBWT 2-07 2 表 7 等級\n3. Knowledge, Skill and Experience／知識、技能、職務経験:\n• Knowledge and skills to maintenance of electrical wiring system and related\nelectrical equipment.\n電気配線組織や関連する電気機器の整備・保守を行う知識と技能。\n• Experience in maintenance of fire alarm systems and protection equipment is\ndesirable.\n火災警報システムや防火設備機器の修理経験が望ましい。\n• Understanding of basic level of English Language is desirable.\n基礎レベルの英語を理解出来る事が望ましい。\n4. License Required／ 必要免許:\n• Current possession of a valid Electrician’s License (Denki Koji-shi 2nd Level).\n電気工事士2種免許証\n• Current possession of Ordinary Vehicle Driver’s License. (not automatic\ntransmission limited)\n普通自動車運転免許 （オートマ限定不可）\nWork schedule：\n• Work Hours: 40 hours / week\n• Workdays: Mon - Fri\n• Work Schedule: 0730-1615\n• Recess: 11:30-12:15\n労働時間: 週40時間\n勤務日: 月～金曜日\nワークスケジュール: 07:30-16:15\n休憩時間: 11:30-12:15\nRemarks: \n• The duty location/section/work schedule may be changed at management’s request. For\nany questions or concerns, please contact the Civilian Personnel Flight.\n監督者からのリクエストにより、勤務場所・部署・勤務時間が変わる可能性があります。ご質問や\nご不明な点がございましたら人事部雇用課までお問い合わせください。\nMain Duties 主な仕事\nPerforms various duties to maintain the Fire Alarm System and Fire Protection equipment installed \nin the base facilities and housing complexes. \nUses and maintains various types of hand and/or power tools, such as screwdrivers, pliers, wire \ncutters, soldering irons, cable pullers, hydraulic benders, and pipe threading machines. \nPerforms other related or incidental duties as assigned. \n基地内の各種施設、住宅に設置されている火災警報システムや防火設備の整備に伴う様々な作業を行 \nう。 \nドライバー、ペンチ、ワイヤーカッター、はんだごて、管用ねじ切り等の様々な手工具、電動式工具を使う。 \n(意訳) \nその他、割り当てられた関連業務または付随業務を遂行する。",
    "sources": [
     "LMO",
     "FSS"
    ],
    "first_seen": "2026-08-11",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-30",
    "active": true,
    "title_en": "Electrician"
   },
@@ -4071,7 +4122,7 @@
     "FSS"
    ],
    "first_seen": "2026-08-11",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-30",
    "active": true,
    "title_en": "Boiler Operator"
   },
@@ -4341,7 +4392,7 @@
     "FSS"
    ],
    "first_seen": "2026-08-11",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-30",
    "active": true,
    "title_en": "Housekeeper"
   },
@@ -4503,7 +4554,7 @@
     "LMO"
    ],
    "first_seen": "2026-08-11",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-30",
    "active": true,
    "title_en": "Engineer position (adaptive specialized work)"
   },
@@ -4551,13 +4602,13 @@
    "lpl": 0,
    "internal_only": false,
    "posting_lang": "bilingual",
-   "desc_en_official": "Minimum Qualification \n採用基準 \n1. Position Title, Number／職種名、職番:\nPlumber, #2218 配管工 ２２１８番\n374 CES/CEOIU 施設中隊\n2. Basic Wage Table, Grade／\n基本給表、職番、 等級\nBWT 2-06 2 表 6 等級\n3. Knowledge, Skills, and Experience/知識、技能、能力：\n• Knowledge and skills to perform maintenance and repair of various type of plumbing \nsystem.\n様々な配管システムの維持管理や修理を行う知識と技能。\n• Understanding of basic level of English Language is desirable.\n基礎レベルの英語を理解出来る事が望ましい。\n4. License Requirement／必要免許:\n• Current possession of a valid ordinary vehicle driver’s license. (Automatic \ntransmission limited is acceptable)\n現在有効な普通自動車運転免許証（オートマ限定可）\nWork Schedule \n• Work Hours: 40 hours/ week   勤務時間：週４０時間   \n• W\norkdays: Monday-Friday 勤務日：月曜日～金曜日\n \n• W\nork Schedule: 730 – 1615 勤務時間：７３０－１６１５\nRemarks \n• The duty location/section/work schedule may be changed at management’s request.\nFor any questions or concerns, please contact the Civilian Personnel Section.\n監督者からのリクエストにより勤務場所・部署・勤務予定表が変わる可能性がありま\nす\n。ご質問やご不明な点がございましたら人事部雇用課までお問い合わせください。\nMain Duties 主な仕事 \nInspects, maintains and repairs base water systems to include 300K linear feet (LF) of water \ndistribution lines systems and seven sewage lift stations. Maintains, repairs, and inspects fire \nhydrants, fire suppression systems and backflow prevention devices. Provides technical \nsupport to work centers for infrastructure systems and coordinates on multi-craft projects. \nCoordinates with controller for job assignment and provides specific information as to \nwhether job is completed or not. \n300K リニアフィート（LF）の配水管システムと 7 つの下水リフトステーションを含む、基本給水システ\nムの検査、保守、修理。 消火栓、消火システム、逆流防止装置の保守、修理、検査。インフラシス\nテムの作業センターに技術サポートを提供し、複数の技術を要するプロジェクトの調整を行う。\nコントローラと仕事の割り当てを調整し、仕事が完了したかどうかの具体的な情報を提供する。",
+   "desc_en_official": "Minimum Qualification \n採用基準 \n1. Position Title, Number／職種名、職番:\nPlumber, #2218 配管工 ２２１８番\n374 CES/CEOIU 施設中隊\n2. Basic Wage Table, Grade／\n基本給表、職番、等級\nBWT 2-06 2 表 6 等級\n3. Knowledge, Skills, and Experience/知識、技能、能力：\n• Knowledge and skills to perform maintenance and repair of various type of plumbing \nsystem.\n様々な配管システムの維持管理や修理を行う知識と技能。\n• Understanding of basic level of English Language is desirable.\n基礎レベルの英語を理解出来る事が望ましい。\n4. License Requirement／必要免許:\n• Current possession of a valid ordinary vehicle driver’s license. (Automatic \ntransmission limited is acceptable)\n現在有効な普通自動車運転免許証（オートマ限定可）\nWork Schedule \n• Work Hours: 40 hours/ week   勤務時間：週４０時間   \n• Workdays: Monday-Friday 勤務日：月曜日～金曜日 \n• Work Schedule: 730 – 1615 勤務時間：７３０－１６１５\nRemarks \n• The duty location/section/work schedule may be changed at management’s request.\nFor any questions or concerns, please contact the Civilian Personnel Section.\n監督者からのリクエストにより勤務場所・部署・勤務予定表が変わる可能性がありま\nす。ご質問やご不明な点がございましたら人事部雇用課までお問い合わせください。\nMain Duties 主な仕事 \nInspects, maintains and repairs base water systems to include 300K linear feet (LF) of water \ndistribution lines systems and seven sewage lift stations. Maintains, repairs, and inspects fire \nhydrants, fire suppression systems and backflow prevention devices. Provides technical \nsupport to work centers for infrastructure systems and coordinates on multi-craft projects. \nCoordinates with controller for job assignment and provides specific information as to \nwhether job is completed or not. \n300K リニアフィート（LF）の配水管システムと 7 つの下水リフトステーションを含む、基本給水システ\nムの検査、保守、修理。 消火栓、消火システム、逆流防止装置の保守、修理、検査。インフラシス\nテムの作業センターに技術サポートを提供し、複数の技術を要するプロジェクトの調整を行う。\nコントローラと仕事の割り当てを調整し、仕事が完了したかどうかの具体的な情報を提供する。",
    "sources": [
     "LMO",
     "FSS"
    ],
    "first_seen": "2026-08-11",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-30",
    "active": true,
    "title_en": "Plumber"
   },
@@ -4609,7 +4660,7 @@
     "LMO"
    ],
    "first_seen": "2026-08-11",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-30",
    "active": true,
    "title_en": "Engineer position (adaptive specialized work)"
   },
@@ -4661,7 +4712,7 @@
     "LMO"
    ],
    "first_seen": "2026-08-11",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-30",
    "active": true,
    "title_en": "Refrigeration & Air Conditioning Mechanic"
   },
@@ -4709,13 +4760,13 @@
    "lpl": 2,
    "internal_only": false,
    "posting_lang": "en",
-   "desc_en_official": "Minimum Qualification \n1. Position Title, Number:\nDental Hyg ienist, #5016\nDHA/JLKB000\n2. Basic Wage Table, Grade,\nand LPL:\nBWT 5-03, LPL: 2\n 3. Language Proficiency Level (LPL): 2\nLPL TOEIC ALCPT(LD) ALCPT TOEFL CASEC EIKEN ~8 Feb 16 8 Feb 16~ PBT CBT iBT \n2 550-729 66-75 75-89 460-549 140-209 50-79 560-869 2nd \n4. Knowledge, Skills, and Abilities:\n• Knowledge to examine patient’s oral condition and provide dental hygiene\ntreatment.\n• Skill in maintaining and sterilizing dental instruments.\n• Skill in operating computers and office automation software (e.g., Microsoft\nWord, Excel, Outlook, etc.) to maintain patient records and confirmation of\nappointment.\n• Ability to conduct training classes of oral hygiene care.\n5. Lic\nense and Certification Requirement:\n• Current possession of a Dental Hygienist License.\n6. Ot\nhers:\n• Must receive vaccination against Influenza (Fl u), Measles, Mumps, Rubella,\nVaricella, Hepatitis B, and Tetanus after the employment date.\nWork Schedule: \n• Work Hours: 40 hours / week\n• Workdays: Monday - Friday\n• Work Schedule: 0700-1600\nRemarks: \n• The duty location, section, or work schedule may be changed at management’s\nrequest.  For any questions or concerns, please contact the JN Staffing Section.\nMain Duties \nClean teeth and mouth of patients after examination by a dental officer. \nMake appropriate entries in dental electronic records and assist in scheduling and planning \nappointments.   \nInstruct patients on proper dental health care and oral hygiene.  \nAssist the dentist during patient treatment and provide support in other areas of the clinic as \nneeded. \nMaintain equipment and ensure the treatment room is kept in a clean condition.  \nPerform other related or incidental duties as assigned.",
+   "desc_en_official": "Minimum Qualification \n1. Position Title, Number:\nDental Hygienist, #5016\nDHA/JLKB000\n2. Basic Wage Table, Grade,\nand LPL:\nBWT 5-03, LPL: 2\n 3. Language Proficiency Level (LPL): 2\nLPL TOEIC ALCPT(LD) ALCPT TOEFL CASEC EIKEN ~8 Feb 16 8 Feb 16~ PBT CBT iBT \n2 550-729 66-75 75-89 460-549 140-209 50-79 560-869 2nd \n4. Knowledge, Skills, and Abilities:\n• Knowledge to examine patient’s oral condition and provide dental hygiene\ntreatment.\n• Skill in maintaining and sterilizing dental instruments.\n• Skill in operating computers and office automation software (e.g., Microsoft\nWord, Excel, Outlook, etc.) to maintain patient records and confirmation of\nappointment.\n• Ability to conduct training classes of oral hygiene care.\n5. License and Certification Requirement:\n• Current possession of a Dental Hygienist License.\n6. Others:\n• Must receive vaccination against Influenza (Flu), Measles, Mumps, Rubella,\nVaricella, Hepatitis B, and Tetanus after the employment date.\nWork Schedule: \n• Work Hours: 40 hours / week\n• Workdays: Monday - Friday\n• Work Schedule: 0700-1600\nRemarks: \n• The duty location, section, or work schedule may be changed at management’s\nrequest.  For any questions or concerns, please contact the JN Staffing Section.\nMain Duties \nClean teeth and mouth of patients after examination by a dental officer. \nMake appropriate entries in dental electronic records and assist in scheduling and planning \nappointments.   \nInstruct patients on proper dental health care and oral hygiene.  \nAssist the dentist during patient treatment and provide support in other areas of the clinic as \nneeded. \nMaintain equipment and ensure the treatment room is kept in a clean condition.  \nPerform other related or incidental duties as assigned.",
    "sources": [
     "LMO",
     "FSS"
    ],
    "first_seen": "2026-08-11",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-30",
    "active": true,
    "title_en": "Dental Hygienist"
   },
@@ -4767,7 +4818,7 @@
     "LMO"
    ],
    "first_seen": "2026-08-11",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-30",
    "active": true,
    "title_en": "Boiler Operator",
    "description_en": "Operation and adjustment of oil, fire yards, boilers and auxiliary equipment. Inspect, repair, and overhaul boilers and auxiliary parts through routine or periodic maintenance. Performs other related or incidental duties as assigned.\nScope of change in job type: Within the scope of Annex I Job Definition of Labor Agreements of Various Agencies\nScope of work location change: Other U.S. military facilities in Japan"
@@ -4875,7 +4926,7 @@
     "LMO"
    ],
    "first_seen": "2026-08-11",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-30",
    "active": true,
    "title_en": "Engineer position (adaptive specialized work)"
   },
@@ -4982,7 +5033,7 @@
     "FSS"
    ],
    "first_seen": "2026-08-11",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-30",
    "active": true,
    "title_en": "Cook"
   },
@@ -5034,7 +5085,7 @@
     "LMO"
    ],
    "first_seen": "2026-08-11",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-30",
    "active": true,
    "title_en": "Cook",
    "description_en": "Preparation, cooking, plating, and other incidental duties in the hotel kitchen.\nScope of change in job type: Within the scope of Annex I Job Definition of Labor Agreements of Various Agencies\nScope of work location change: Other U.S. military facilities in Japan"
@@ -5141,7 +5192,7 @@
     "LMO"
    ],
    "first_seen": "2026-08-11",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-30",
    "active": true,
    "title_en": "Telephone Operator",
    "description_en": "Telephone exchange service at hotels.\nPerform other related and incidental duties.\nScope of change in job type: Within the scope of Annex I Job Definition of Labor Agreements of Various Agencies\nScope of work location change: Other U.S. military facilities in Japan"
@@ -5194,7 +5245,7 @@
     "LMO"
    ],
    "first_seen": "2026-08-11",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-30",
    "active": true,
    "title_en": "Information processing technology specialist (adaptive specialist work)",
    "description_en": "[Job title] Information processing technology specialist (adaptive specialized work) [Vacancy PR number] MLC (III) 25-182-01 [English name] IT Specialist (General) (1 table 6 grade)\nAs an IT specialist, he is responsible for all aspects of system management, system analysis, customer support, and security for Stars and Stripes Newspaper. Responsible for ensuring safe and reliable systems. The job requires skills and knowledge, including analyzing data/systems, troubleshooting problems, and evaluating established methods and procedures.\n*Please refer to the Army website for details.\nScope of change in job type: Within the scope of the basic labor contract Appendix I Job Definition\n*Scope of change in work location: Other US military facilities in Japan"
@@ -5247,7 +5298,7 @@
     "LMO"
    ],
    "first_seen": "2026-08-11",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-30",
    "active": true,
    "title_en": "Janitor",
    "description_en": "Perform cleaning work for hotel facilities and other incidental work.\nScope of change in job type: Within the scope of Annex I Job Definition of Labor Agreements of Various Agencies\n*Scope of change in work location: Other US military facilities in Japan"
@@ -5300,7 +5351,7 @@
     "LMO"
    ],
    "first_seen": "2026-08-11",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-30",
    "active": true,
    "title_en": "Engineer position (civil engineering)",
    "description_en": "[Job type] Engineer position (civil engineering)\n★Be sure to enter the \"reference number\" in the vacancy publicity number column.\n*Depending on the applicant's qualifications, you may be hired as a training level at Grade 1 Table 6. For more information, please contact the Employment Division of the Human Resources Department directly.\nWe perform preventive maintenance, analysis of maintenance, resource optimization, life cycle planning, operation and maintenance of facilities such as design, construction, maintenance, repair, refurbishment, acquisition, and disposal, as well as engineering work related to utility systems and infrastructure equipment. They also analyze processes based on work programs and data, consider project bids, prepare contract documents, and provide translation and interpretation.\n★If you have no criminal history, be sure to write [NONE] in the 12th criminal history column on the first page of your resume.\nAlso, don't forget to fill in the signature of job applicant No. 17 on the 4th sheet.\nScope of change in job type: Within the scope of the basic labor contract Appendix I Job Definition\nScope of work location change: Other U.S. military facilities in Japan"
@@ -5353,7 +5404,7 @@
     "LMO"
    ],
    "first_seen": "2026-08-11",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-30",
    "active": true,
    "title_en": "Engineering profession (electronic technology) (1 table 5 grade)"
   },
@@ -5457,7 +5508,7 @@
     "LMO"
    ],
    "first_seen": "2026-08-11",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-30",
    "active": true,
    "title_en": "Security Guard"
   },
@@ -5563,7 +5614,7 @@
    ],
    "first_seen": "2026-08-11",
    "last_seen": "2026-11-23",
-   "active": true,
+   "active": false,
    "title_en": "Waiter / Waitress",
    "description_en": "Serving customers primarily whose native language is English at hotel restaurants (elegant dining, family restaurants, banquet halls, etc.). Carry out other related and incidental work.\nScope of changes in work content: Within the scope of the Labor Agreement Annex I Job Definition of Various Agencies\nScope of work location change: Other U.S. military facilities in Japan"
   },
@@ -6040,7 +6091,7 @@
    "jp_mentioned": false,
    "jp_note": "",
    "first_seen": "2026-11-23",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-30",
    "active": true
   },
   {
@@ -6071,7 +6122,7 @@
    "jp_mentioned": false,
    "jp_note": "",
    "first_seen": "2026-08-17",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-30",
    "active": true,
    "title_en": "Freight Rate Specialist (leader)"
   },
@@ -6103,7 +6154,7 @@
    "jp_mentioned": false,
    "jp_note": "",
    "first_seen": "2026-10-05",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-30",
    "active": true,
    "title_en": "tractor trailer driver"
   },
@@ -6295,7 +6346,7 @@
    "jp_mentioned": false,
    "jp_note": "",
    "first_seen": "2026-09-21",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-30",
    "active": true,
    "title_en": "placement specialist"
   },
@@ -6342,7 +6393,7 @@
    "eng_level": null,
    "internal_only": false,
    "posting_lang": "bilingual",
-   "desc_en_official": "Minimum Qualification\n採用基準 \n1. Position Title, Number/職種名、職番:\nPainter, #2206\n塗装工, 2206番 374CES/CEOHS 施設中隊\n2. Basic Wage Table, Grade /\n基本給表、等級: BWT \n2\n-06, 2表 6等級\n3. Knowledge and Experience/知識と職務経験:\n• Work experience of painting various object and interior/exterior of structures.\n様々な物体の塗装、および建物内/外装の塗装業務の実務経験。\n• Know\nledge of preparing surfaces of prior to painting.\n塗装前の下地処理に関する知識。\n• Oper\nate PC and proficient in basic English are desirable.\nパソコンの操作ができ、基本的な英語力があることが望ましい。\n4. License Requirement/必要免許：\n• Current possession of a valid Ordinary Vehicle Driver’s License. (Automatic Transmission\nonly is not allowed)\n普通自動車運転免許（オートマ限定不可）\n4. Others/その他 :\n• Working at heights, exposed to loud noise, dust, heat, sparks form high-temperature\nwelding, fumes, extreme weather (hot/cold/snow/rain/strong wind), and early morning work\nschedule.\n高所での作業、騒音・粉塵・熱・高温溶接による火花・ガス（煙・蒸気）にさらされる環\n境、過酷な気象条件（酷暑／極寒／雪／雨／強風）、早朝からの勤務スケジュール等への\n対応が可能なこと。\nWork schedule： \n• Work Hours: 40 hours / week 週40時間勤務\n• Wo\nrkdays: Mon - Fri 勤務日: 月-金曜日\n• Work Schedule: 07:30-16:15 勤務時間: 07:30-16:15\nRemarks: \n• The duty location/section/work schedule may be changed at management’s request. For\nany questions or concerns, please contact the LN Staffing Section.\n監督者からのリクエストにより勤務場所・部署・勤務予定表が変わる可能性があります。 ご質問\nやご不明な点がございましたら人事部雇用課までお問い合わせください。\nMain Duties /主な仕事\nPerforms major painting duties and responsibilities to include prepares surfaces prior to painting \ninterior and exterior structures, road markings and airfield/runway markings. \nPerform and manage the Inventory of tools, materials, solvents, and paint utilizing software programs \nPerforms minor carpentry assistance to include erects new structures and modifies existing facilities \nas required. \nPerforms minor locksmith assistance to include installs lock systems in and on metal and wood door \nsystems. \nPerforms minor welding assistance to include lays out work plans using blueprints, sketches and/or \nother written/verbal instructions. \nPerforms other related or incidental duties as assigned. \n内装・外装構造物、道路標示、および飛行場・滑走路の標示の塗装に先立ち、下地処理を行うな\nど、塗装業務の主要な職務と責任を遂行する。 \nソフトウェアプログラムを活用して、工具、資材、溶剤、塗料の在庫管理を行う。 \n必要に応じて、新しい構造物の設置や既存施設の改修など、軽微な大工作業の補助を行う \n金属製および木製ドアシステムへの錠前システムの取り付けなど、軽微な錠前作業の補助を行う。 \n軽微な溶接補助業務を行う。これには設計図、スケッチ、および/またはその他の書面・口頭によ\nる指示を用いて作業計画を策定することが含まれる。 \nその他、割り当てられた関連業務または付随業務を遂行する。 \n \n  \nMinimum Qualification \n採用基準 \n \n1. Position Title, Number／職種名、職番： \n    Boiler Plant Operator, #2049 \n ボイラー装置操作工 \n  374 CES/CEOIH 施設中隊 \n2. Basic Wage Table, Grade \n    基本給表、等級： \n    BWT 2-06 2表 6等級 \n \n3. Knowledge, Skills, and Abilities／知識、技術、能力： \n• Work experience in operating boiler plant or related system is desirable. \nボイラー装置及び関連システムを操作する職務経験があれば望ましい。 \n \n4. License and Certification Requirement／必要資格等： \n• Current possession of a Second-Class Boiler License or passes of examination of \nSecond-Class Boiler Operator (Requires the license before employment date). \n2 級ボイラー技士免許または 2 級ボイラー技士免許試験合格 (採用日までに要免許取得) \n• Current possession of Ordinary Vehicle Driver’s License (not automatic transmission \nlimited) is desirable.) \n普通自動車運転免許（オートマ限定不可があれば望ましい） \n \n  \nWork schedule： \n• Work Hours:  160 hours/month (average 40 hours/week)   勤務時間：月160時間(平均週40時間) \n• Workdays:  Rotating shift                                                     勤務日： 交代勤務制 \n• Work Schedule: Rotation of 3 days of 1800-700, 2 days off, 2 days of 630-1830, 1day off  \n            (10 hours workday twice a month for adjustment)               \n勤務時間：3日間の1800-0700勤務、2日間休み、2日間の0630-1830勤務、1日休みを繰り返す\n（ただし月2回10時間勤務により時間調整をする） \nRemarks: \n• The duty location/section/work schedule may be changed at management’s request.  \nFor any questions or concerns, please contact the JN Staffing Section. \n監督者からの要求により勤務場所・部署・就業計画が変わる可能性があります。 ご質問や不\n明な点がございましたら人事部雇用課までお問い合わせください。 \n \n \nMain Duties 主な仕事 \n \nPrepares and maintains various types of oil fired boilers and auxiliary equipment to generate steam; \nmonitors safety controls, regulators, and automatic equipment; makes manual adjustments to correct \nsteam pressure, fuel-air ratio and other operating factors; performs preventive maintenance on tools \nand equipment; accurately reads gauges and meters and records boiler operating data on operating \nlogs as required; provides status of ongoing operations to Foreman; coordinates with Foreman to \naccommodate unforeseen emergencies such as boiler failure and emergency repairs. \nExercises safe operation; ensures tools, equipment, parts and supplies are in good working conditions \nand used properly; reports all unsafe conditions, mishaps to Foreman. Maintains a clean job \nenvironment. Complies with all hazardous waste accumulation and disposal procedures, annual \nmaintenance and inspection, and Lock-Out/Tag-Out programs. \nAssists the Heating Distribution shop performing maintenance on heating and hot water systems. \n各種灯油式ボイラー及び補助装置の準備及びメンテナンスを行う。安全制御装置、レギュレーター、\n自動装置を監視し、蒸気圧、燃料空気混合比等を修正するために手動調整を行い、工具、機器の予防\nや整備を行う。ゲージ、メーターを正確に読み取り、必要に応じてボイラー稼動記録をつけ、監督者\nに稼動状況を報告する。ボイラーの故障及び緊急修理等の不測の事態に対応すべく、監督者と調整を\nとる。 \n工具、機器、部品、補給品が、良好な状態にあり適切に使用されていることを確認し、危険な状況/事\n故/等の報告を監督者へ行う。 \n暖房、給湯システムのメンテナンスを行い、ヒーティングディストリビューション部のサポートを行う。 \nCondition of Employment:   \nThis position is designated as Mission Essential. Incumbents are required to report to work or \nto remain at work to accomplish the mission of US Forces Japan during emergencies or \nexigent situations. Designations are NOT tied to combat operations or mobilization. \n雇用条件： \nこの職種は任務遂行に不可決なものとして指定されています。緊急時や非常事態において、在日米軍\nの任務を遂行するために出勤または勤務することが求められる。ただし戦闘活動や動員には適用され\nません。",
+   "desc_en_official": "Minimum Qualification\n採用基準 \n1. Position Title, Number/職種名、職番:\nPainter, #2206\n塗装工, 2206番 374CES/CEOHS 施設中隊\n2. Basic Wage Table, Grade /\n基本給表、等級: BWT \n2-06, 2表 6等級\n3. Knowledge and Experience/知識と職務経験:\n• Work experience of painting various object and interior/exterior of structures.\n様々な物体の塗装、および建物内/外装の塗装業務の実務経験。\n• Knowledge of preparing surfaces of prior to painting.\n塗装前の下地処理に関する知識。\n• Operate PC and proficient in basic English are desirable.\nパソコンの操作ができ、基本的な英語力があることが望ましい。\n4. License Requirement/必要免許：\n• Current possession of a valid Ordinary Vehicle Driver’s License. (Automatic Transmission\nonly is not allowed)\n普通自動車運転免許（オートマ限定不可）\n4. Others/その他 :\n• Working at heights, exposed to loud noise, dust, heat, sparks form high-temperature\nwelding, fumes, extreme weather (hot/cold/snow/rain/strong wind), and early morning work\nschedule.\n高所での作業、騒音・粉塵・熱・高温溶接による火花・ガス（煙・蒸気）にさらされる環\n境、過酷な気象条件（酷暑／極寒／雪／雨／強風）、早朝からの勤務スケジュール等への\n対応が可能なこと。\nWork schedule： \n• Work Hours: 40 hours / week 週40時間勤務\n• Workdays: Mon - Fri 勤務日: 月-金曜日\n• Work Schedule: 07:30-16:15 勤務時間: 07:30-16:15\nRemarks: \n• The duty location/section/work schedule may be changed at management’s request. For\nany questions or concerns, please contact the LN Staffing Section.\n監督者からのリクエストにより勤務場所・部署・勤務予定表が変わる可能性があります。 ご質問\nやご不明な点がございましたら人事部雇用課までお問い合わせください。\nMain Duties /主な仕事\nPerforms major painting duties and responsibilities to include prepares surfaces prior to painting \ninterior and exterior structures, road markings and airfield/runway markings. \nPerform and manage the Inventory of tools, materials, solvents, and paint utilizing software programs \nPerforms minor carpentry assistance to include erects new structures and modifies existing facilities \nas required. \nPerforms minor locksmith assistance to include installs lock systems in and on metal and wood door \nsystems. \nPerforms minor welding assistance to include lays out work plans using blueprints, sketches and/or \nother written/verbal instructions. \nPerforms other related or incidental duties as assigned. \n内装・外装構造物、道路標示、および飛行場・滑走路の標示の塗装に先立ち、下地処理を行うな\nど、塗装業務の主要な職務と責任を遂行する。 \nソフトウェアプログラムを活用して、工具、資材、溶剤、塗料の在庫管理を行う。 \n必要に応じて、新しい構造物の設置や既存施設の改修など、軽微な大工作業の補助を行う \n金属製および木製ドアシステムへの錠前システムの取り付けなど、軽微な錠前作業の補助を行う。 \n軽微な溶接補助業務を行う。これには設計図、スケッチ、および/またはその他の書面・口頭によ\nる指示を用いて作業計画を策定することが含まれる。 \nその他、割り当てられた関連業務または付随業務を遂行する。 \n \n  \nMinimum Qualification \n採用基準 \n \n1. Position Title, Number／職種名、職番： \n    Boiler Plant Operator, #2049 \n ボイラー装置操作工 \n  374 CES/CEOIH 施設中隊 \n2. Basic Wage Table, Grade \n    基本給表、等級： \n    BWT 2-06 2表 6等級 \n \n3. Knowledge, Skills, and Abilities／知識、技術、能力： \n• Work experience in operating boiler plant or related system is desirable. \nボイラー装置及び関連システムを操作する職務経験があれば望ましい。 \n \n4. License and Certification Requirement／必要資格等： \n• Current possession of a Second-Class Boiler License or passes of examination of \nSecond-Class Boiler Operator (Requires the license before employment date). \n2 級ボイラー技士免許または 2 級ボイラー技士免許試験合格 (採用日までに要免許取得) \n• Current possession of Ordinary Vehicle Driver’s License (not automatic transmission \nlimited) is desirable.) \n普通自動車運転免許（オートマ限定不可があれば望ましい） \n \n  \nWork schedule： \n• Work Hours:  160 hours/month (average 40 hours/week)   勤務時間：月160時間(平均週40時間) \n• Workdays:  Rotating shift                                                     勤務日： 交代勤務制 \n• Work Schedule: Rotation of 3 days of 1800-700, 2 days off, 2 days of 630-1830, 1day off  \n            (10 hours workday twice a month for adjustment)               \n勤務時間：3日間の1800-0700勤務、2日間休み、2日間の0630-1830勤務、1日休みを繰り返す\n（ただし月2回10時間勤務により時間調整をする） \nRemarks: \n• The duty location/section/work schedule may be changed at management’s request.  \nFor any questions or concerns, please contact the JN Staffing Section. \n監督者からの要求により勤務場所・部署・就業計画が変わる可能性があります。 ご質問や不\n明な点がございましたら人事部雇用課までお問い合わせください。 \n \n \nMain Duties 主な仕事 \n \nPrepares and maintains various types of oil fired boilers and auxiliary equipment to generate steam; \nmonitors safety controls, regulators, and automatic equipment; makes manual adjustments to correct \nsteam pressure, fuel-air ratio and other operating factors; performs preventive maintenance on tools \nand equipment; accurately reads gauges and meters and records boiler operating data on operating \nlogs as required; provides status of ongoing operations to Foreman; coordinates with Foreman to \naccommodate unforeseen emergencies such as boiler failure and emergency repairs. \nExercises safe operation; ensures tools, equipment, parts and supplies are in good working conditions \nand used properly; reports all unsafe conditions, mishaps to Foreman. Maintains a clean job \nenvironment. Complies with all hazardous waste accumulation and disposal procedures, annual \nmaintenance and inspection, and Lock-Out/Tag-Out programs. \nAssists the Heating Distribution shop performing maintenance on heating and hot water systems. \n各種灯油式ボイラー及び補助装置の準備及びメンテナンスを行う。安全制御装置、レギュレーター、\n自動装置を監視し、蒸気圧、燃料空気混合比等を修正するために手動調整を行い、工具、機器の予防\nや整備を行う。ゲージ、メーターを正確に読み取り、必要に応じてボイラー稼動記録をつけ、監督者\nに稼動状況を報告する。ボイラーの故障及び緊急修理等の不測の事態に対応すべく、監督者と調整を\nとる。 \n工具、機器、部品、補給品が、良好な状態にあり適切に使用されていることを確認し、危険な状況/事\n故/等の報告を監督者へ行う。 \n暖房、給湯システムのメンテナンスを行い、ヒーティングディストリビューション部のサポートを行う。 \nCondition of Employment:   \nThis position is designated as Mission Essential. Incumbents are required to report to work or \nto remain at work to accomplish the mission of US Forces Japan during emergencies or \nexigent situations. Designations are NOT tied to combat operations or mobilization. \n雇用条件： \nこの職種は任務遂行に不可決なものとして指定されています。緊急時や非常事態において、在日米軍\nの任務を遂行するために出勤または勤務することが求められる。ただし戦闘活動や動員には適用され\nません。",
    "contract": "MLA",
    "employment_type": "regular",
    "category": "other",
@@ -6358,7 +6409,7 @@
    "jp_mentioned": false,
    "jp_note": "",
    "first_seen": "2026-11-09",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-30",
    "active": true,
    "title_en": "Painter"
   },
@@ -6454,7 +6505,7 @@
    "jp_mentioned": false,
    "jp_note": "",
    "first_seen": "2026-11-23",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-30",
    "active": true
   },
   {
@@ -6549,7 +6600,7 @@
    "jp_mentioned": false,
    "jp_note": "",
    "first_seen": "2026-11-23",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-30",
    "active": true
   },
   {
@@ -6564,7 +6615,7 @@
    "eng_level": null,
    "internal_only": false,
    "posting_lang": "bilingual",
-   "desc_en_official": "Minimum Qualification \nMLC/IHA 採用基準 \n1. Position Title, Number/職種名、職番:\nHeavy Duty Equipment Operator    #2135\n重車両装置運転手 2135 番 374CES/CEOHP\n2. Basic Wage Table, Grade\n基本給表、職番、等級 :\nBWT 2-06, 2表 6等級\n3. Knowledge, Skills and Work Experience/知識、技能、職務経験:\n• E xperience of operating vehicle/equipment to accomplish earth-moving projects and\nutility repairs.\n土木工事（造成・整地・掘削作業等）およびライフライン（電気・ガス・水道等のイ\nンフラ）修繕を遂行するための、車両および建設重機等の運転・操作経験。\n• E\nxperience of basic vehicle inspections.\n車両の日常点検（基本的な車両検査・始動前点検等）に関する実務経験。\n• A\nbility to maintain and operate pavement sweepers.\n路面清掃車（ロードスイーパー／パブメントスイーパー）を維持管理し、操作・\n運転する能力。\n4. Li\ncense and Certificate Requirement/必要資格等: (要証明書コピー添付)\n• Current possession of an ordinary vehicle driver’s license.\n現在有効の普通自動車運転免許証\n• C\nurrent possession of a Forklift Operator’s Certificate.\n現在有効のフォークリフト技能講習修了証\n• C\nurrent possession of a Large Special Sized Vehicle Driver’s License\n現在有効の大型特殊自動車運転免許証\n• C\nurrent possession of a Middle-Sized Vehicle Driver’s License.\n現在有効の中型自動車運転免許証\n5. O\nthers／その他：\n• Working at heights, exposed to loud noise, dust, heat, sparks form high-temperature\nwelding, chemical fumes, vibration from construction equipment, extreme weather, and\nshift and irregular schedule work.\n高所、大きな音、ほこり、熱、高温溶接の火花、煙や蒸気や化学物質の煙にさらされ\nたり、工事の振動厳しい天候での作業、また不規則なシフトスケジュールでの勤務に\n対応できること。\nWork schedule： \n• Work Hours:  40 hours / week  勤務時間：週40時間        \n• Workdays:  Mon - Fri 勤務日：月曜日～金曜日\n• W\nork Schedule: 0730-1615  勤務時間：07:30 – 16:15 \nRemarks: \n• The duty location / section / work schedule may be changed at management’s request. For any\nquestions or concerns, please contact the JN Staffing Section.\n監督者からのリクエストにより勤務場所・部署・勤務予定表が変わる\n場合があります。\nご質問やご不明な点がございましたら人事部雇用課までお問い合わせください。\n \nMain Duties  \nOperates Multi-Purpose pavement sweepers to remove debris from the runway, taxiways and the \nparking aprons on the airfield and will sweep roads, streets and parking lots throughout the main base. \nConducts repair work on all rigid/flexible pavements, traffic signs and security fences on Yokota AB to \ninclude twelve satellite sites in Japan. \nPerforms daily inspections on all vehicles and/or heavy equipment needed to carry out assigned daily \nwork. \nPerforms other related or incidental duties as assigned. \n多目的路面清掃車を操作・運転し、飛行場内の滑走路、誘導路、および駐機場から異物やゴミを取り\n除くほか、基地主要エリア全域の道路、街路、および駐車場において清掃業務を行う。 \n横田基地および日本国内にある12箇所の補助施設（サテライトサイト：所沢送信所、多摩ヒルズ、府\n中基地等）における、すべてのコンクリート舗装およびアスファルト舗装、交通標識、セキュリティ\nフェンスの補修・修繕業務を行う。 \n指示された日々の業務を遂行するために必要となる、すべての車両および建設重機の日常点検（始動\n前・運行前点検等）を実施する。 \n指示に応じ、その他の関連する業務、または付随する業務を遂行する。 \nCondition of Employment: \nThis position is designated as Mission Essential. Incumbents are required to report to work or \nto remain at work to accomplish the mission of US Forces Japan during emergencies or \nexigent situations. Designations are NOT tied to combat operations or mobilization. \n \n本職務はミッションエッセンシャルに指定されています。採用者は緊急事態、または緊迫した状況下\nにおいて、在日米軍の任務を遂行するために職場に出勤すること、または職場に留まって業務を継続\nすることが義務付けられています。なおこの指定は戦闘作戦や動員に連動するものではありません。",
+   "desc_en_official": "Minimum Qualification \nMLC/IHA 採用基準 \n1. Position Title, Number/職種名、職番:\nHeavy Duty Equipment Operator    #2135\n重車両装置運転手 2135 番 374CES/CEOHP\n2. Basic Wage Table, Grade\n基本給表、職番、等級:\nBWT 2-06, 2表 6等級\n3. Knowledge, Skills and Work Experience/知識、技能、職務経験:\n• E xperience of operating vehicle/equipment to accomplish earth-moving projects and\nutility repairs.\n土木工事（造成・整地・掘削作業等）およびライフライン（電気・ガス・水道等のイ\nンフラ）修繕を遂行するための、車両および建設重機等の運転・操作経験。\n• Experience of basic vehicle inspections.\n車両の日常点検（基本的な車両検査・始動前点検等）に関する実務経験。\n• Ability to maintain and operate pavement sweepers.\n路面清掃車（ロードスイーパー／パブメントスイーパー）を維持管理し、操作・\n運転する能力。\n4. License and Certificate Requirement/必要資格等: (要証明書コピー添付)\n• Current possession of an ordinary vehicle driver’s license.\n現在有効の普通自動車運転免許証\n• Current possession of a Forklift Operator’s Certificate.\n現在有効のフォークリフト技能講習修了証\n• Current possession of a Large Special Sized Vehicle Driver’s License\n現在有効の大型特殊自動車運転免許証\n• Current possession of a Middle-Sized Vehicle Driver’s License.\n現在有効の中型自動車運転免許証\n5. Others／その他：\n• Working at heights, exposed to loud noise, dust, heat, sparks form high-temperature\nwelding, chemical fumes, vibration from construction equipment, extreme weather, and\nshift and irregular schedule work.\n高所、大きな音、ほこり、熱、高温溶接の火花、煙や蒸気や化学物質の煙にさらされ\nたり、工事の振動厳しい天候での作業、また不規則なシフトスケジュールでの勤務に\n対応できること。\nWork schedule： \n• Work Hours:  40 hours / week  勤務時間：週40時間        \n• Workdays:  Mon - Fri 勤務日：月曜日～金曜日\n• Work Schedule: 0730-1615  勤務時間：07:30 – 16:15 \nRemarks: \n• The duty location / section / work schedule may be changed at management’s request. For any\nquestions or concerns, please contact the JN Staffing Section.\n監督者からのリクエストにより勤務場所・部署・勤務予定表が変わる場合があります。\nご質問やご不明な点がございましたら人事部雇用課までお問い合わせください。\n \nMain Duties  \nOperates Multi-Purpose pavement sweepers to remove debris from the runway, taxiways and the \nparking aprons on the airfield and will sweep roads, streets and parking lots throughout the main base. \nConducts repair work on all rigid/flexible pavements, traffic signs and security fences on Yokota AB to \ninclude twelve satellite sites in Japan. \nPerforms daily inspections on all vehicles and/or heavy equipment needed to carry out assigned daily \nwork. \nPerforms other related or incidental duties as assigned. \n多目的路面清掃車を操作・運転し、飛行場内の滑走路、誘導路、および駐機場から異物やゴミを取り\n除くほか、基地主要エリア全域の道路、街路、および駐車場において清掃業務を行う。 \n横田基地および日本国内にある12箇所の補助施設（サテライトサイト：所沢送信所、多摩ヒルズ、府\n中基地等）における、すべてのコンクリート舗装およびアスファルト舗装、交通標識、セキュリティ\nフェンスの補修・修繕業務を行う。 \n指示された日々の業務を遂行するために必要となる、すべての車両および建設重機の日常点検（始動\n前・運行前点検等）を実施する。 \n指示に応じ、その他の関連する業務、または付随する業務を遂行する。 \nCondition of Employment: \nThis position is designated as Mission Essential. Incumbents are required to report to work or \nto remain at work to accomplish the mission of US Forces Japan during emergencies or \nexigent situations. Designations are NOT tied to combat operations or mobilization. \n \n本職務はミッションエッセンシャルに指定されています。採用者は緊急事態、または緊迫した状況下\nにおいて、在日米軍の任務を遂行するために職場に出勤すること、または職場に留まって業務を継続\nすることが義務付けられています。なおこの指定は戦闘作戦や動員に連動するものではありません。",
    "contract": "MLA",
    "employment_type": "regular",
    "category": "other",
@@ -6580,7 +6631,7 @@
    "jp_mentioned": false,
    "jp_note": "",
    "first_seen": "2026-11-23",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-30",
    "active": true
   },
   {
@@ -6707,7 +6758,7 @@
    "jp_mentioned": false,
    "jp_note": "",
    "first_seen": "2026-11-23",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-30",
    "active": true
   },
   {
@@ -6770,7 +6821,7 @@
    "jp_mentioned": false,
    "jp_note": "",
    "first_seen": "2026-08-17",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-30",
    "active": true,
    "title_en": "Engineering profession (electronic)"
   },
@@ -6802,7 +6853,7 @@
    "jp_mentioned": false,
    "jp_note": "",
    "first_seen": "2026-08-25",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-30",
    "active": true
   },
   {
@@ -6833,7 +6884,7 @@
    "jp_mentioned": false,
    "jp_note": "",
    "first_seen": "2026-08-17",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-30",
    "active": true
   },
   {
@@ -6992,7 +7043,7 @@
    "jp_mentioned": false,
    "jp_note": "",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-30",
    "active": true,
    "title_en": "Auto body/fender repairman"
   },
@@ -7126,5 +7177,5 @@
   }
  ],
  "fss_source_url": "https://yokota374fss.com/wp-content/uploads/2026/11/Yokota-Vacancy-Announcement-for-LN-19-Nov-26.pdf",
- "fss_updated": "2026-11-23T14:28:22+09:00"
+ "fss_updated": "2026-11-30T14:55:01+09:00"
 }
